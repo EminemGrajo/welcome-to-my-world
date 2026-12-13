@@ -6,7 +6,7 @@
 .precious-photo img{border-radius:17px}
 .precious-copy h3{font-family:'Playfair Display',serif;font-size:clamp(1.65rem,3vw,2.15rem);color:#55434d;margin:5px 0 15px}
 .precious-copy p{color:#877681;margin:0 0 15px}
-.precious-copy blockquote{margin:20px 0 0;padding:14px 18px;background:#fbeaf1;border-left:3px solid #c77e9c;border-radius:0 12px 12px 0;color:#b77d97;font-family:'Playfair Display',serif;font-style:italic;font-weight:600}
+.precious-copy blockquote{margin:20px 0 0;padding:14px 18px;background:#F6927E;border-left:3px solid #c77e9c;border-radius:0 12px 12px 0;color:#b77d97;font-family:'Playfair Display',serif;font-style:italic;font-weight:600}
 .memory-section{background:linear-gradient(180deg,#fff8fb,#fffdfd)}
 .hero{background:linear-gradient(125deg,#d99ab3,#edc4d3 58%,#f8e4ec)}
 .baking-panel{background:linear-gradient(125deg,#d99ab3,#edc4d3)}
