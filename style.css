@@ -2,7 +2,7 @@
 
 /* New airy Precious Moments feature */
 .precious-feature{display:grid;grid-template-columns:minmax(0,.92fr) minmax(0,1.08fr);gap:clamp(28px,5vw,66px);align-items:center;background:#fff;border:1px solid #f8edf1;border-radius:30px;padding:clamp(20px,4vw,42px);box-shadow:0 20px 55px rgba(190,132,157,.07)}
-.precious-photo{height:390px;position:relative;padding:10px;background:#fffafd;border:1px solid #f7e9ef;border-radius:24px;transform:rotate(-1.2deg)}
+.precious-photo{height:390px;position:relative;padding:10px;background:#C7DD9D;border:1px solid #f7e9ef;border-radius:24px;transform:rotate(-1.2deg)}
 .precious-photo img{border-radius:17px}
 .precious-copy h3{font-family:'Playfair Display',serif;font-size:clamp(1.65rem,3vw,2.15rem);color:#55434d;margin:5px 0 15px}
 .precious-copy p{color:#877681;margin:0 0 15px}
