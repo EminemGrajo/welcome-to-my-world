@@ -11,6 +11,6 @@
 .hero{background:linear-gradient(125deg,#d99ab3,#edc4d3 58%,#f8e4ec)}
 .baking-panel{background:linear-gradient(125deg,#d99ab3,#edc4d3)}
 .thank-you{background:#F6927E}
-footer{background:#83b2ce}
+footer{background:#F3587A}
 @media(max-width:760px){.precious-feature{grid-template-columns:1fr;gap:26px;padding:22px}.precious-photo{height:330px;max-width:480px;width:100%;margin:auto}.precious-copy{padding:0 2px}}
 @media(max-width:420px){.precious-photo{height:280px}}
